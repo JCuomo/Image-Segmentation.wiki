@@ -1,5 +1,3 @@
-Welcome to the CS535TermProject wiki!
-
 # Main links
 https://www.kaggle.com/kmader/rsna-bone-age
 http://rsnachallenges.cloudapp.net/competitions/4#results
